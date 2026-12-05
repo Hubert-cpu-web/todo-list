@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List 🍊</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="kotak">
+      <h1>🍊 To-Do List Ku</h1>
+      <p>a little corner for a Rex Orange County fan</p>
+
+        <div class="tema">
+        <button data-tema="jeruk">Jeruk 🍊</button>
+        <button data-tema="bunga">Bunga 🌻</button>
+        <button data-tema="malam">Malam 🌙</button>
+      </div>
+
+      <div id="login">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="sandi" placeholder="Password">
+        <button id="masuk">Masuk</button>
+      </div>
+
+      <div class="baris">
+        <input type="text" id="isian" placeholder="Tulis tugas...">
+        <input type="date" id="tanggal">
+        <button id="tombol">Tambah</button>
+      </div>
+
+      <p id="info"></p>
+      <div class="bar"><div id="isiBar"></div></div>
+      <div id="kebun"></div>
+      <ul id="daftar"></ul>
+
+      <div class="musik">
+        <h3>🎧 Music Player</h3>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/3eHX7aYtV7VxxSZmWBEKPA?utm_source=generator&si=7ab28eb5eef54d73" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+
+      <button id="keluar">Keluar</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
